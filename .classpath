@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-16">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="lib/chesc-fixed-no-ps.jar"/>
+	<classpathentry kind="lib" path="lib/chesc-ps.jar"/>
+	<classpathentry kind="lib" path="lib/hyflex_ext.jar"/>
+	<classpathentry kind="lib" path="lib/benchmarks/com.thoughtworks.xstream_1.3.0.jar"/>
+	<classpathentry kind="lib" path="lib/benchmarks/jcommander.jar"/>
+	<classpathentry kind="lib" path="lib/benchmarks/jppf-client-3.3.3.jar"/>
+	<classpathentry kind="lib" path="lib/benchmarks/jppf-common-3.3.3.jar"/>
+	<classpathentry kind="lib" path="lib/benchmarks/jppf-common-node-3.3.3.jar"/>
+	<classpathentry kind="lib" path="lib/benchmarks/jppf-server-3.3.3.jar"/>
+	<classpathentry kind="lib" path="lib/benchmarks/slf4j.jar"/>
+	<classpathentry kind="lib" path="lib/benchmarks/logback.jar"/>
+	<classpathentry kind="lib" path="lib/commons-collections4-4.1.jar"/>
+	<classpathentry kind="lib" path="lib/poi-3.17.jar"/>
+	<classpathentry kind="lib" path="lib/poi-ooxml-3.17.jar"/>
+	<classpathentry kind="lib" path="lib/poi-ooxml-schemas-3.17.jar"/>
+	<classpathentry kind="lib" path="lib/postgresql-42.4.1.jar"/>
+	<classpathentry kind="lib" path="lib/xmlbeans-2.6.5.jar"/>
+	<classpathentry kind="lib" path="lib/json-20210307.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>

@@ -1,0 +1,17 @@
+#no comment
+#Mon Apr 03 14:29:29 MYT 2023
+LL_IntensityOfMutation=0.1528
+INTERLEAVED_FractionORTBeforeDropping=0.025
+precision=0.0000009
+IGFS_numberLS=1
+LLSTATS_MaxFractionOfTime=0.075
+ILS_ProbabilityAcceptingWorsening=0.0
+DEBUG=false
+LL_MaxTimeToSetDepthOfSearch=10000
+LLSTATS_MaxIterations=25
+RD_KeepBest=2
+IGFS_numberOfRRmin=1
+IGFS_TemperatureAcceptingWorsening=0.87
+ILS_PerturbationSize=1
+IGFS_numberOfRRspread=1
+LL_DepthOfSearch=0.8892
